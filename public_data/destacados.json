@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-04T22:03:31.258585+00:00",
+  "timestamp": "2026-12-05T00:15:48.607627+00:00",
   "summary": {
     "total_analyzed": 2342,
-    "total_destacados": 514,
+    "total_destacados": 506,
     "total_long": 15,
     "total_short": 15,
     "top_long_score": 85,
@@ -13,7 +13,7 @@
   "long": [
     {
       "ticker": "BRX",
-      "timestamp": "2026-12-04T21:56:02.363346+00:00",
+      "timestamp": "2026-12-05T00:08:18.790838+00:00",
       "score": 85,
       "color": "green",
       "side": "long",
@@ -475,7 +475,7 @@
     },
     {
       "ticker": "WELL",
-      "timestamp": "2026-12-04T21:57:47.389182+00:00",
+      "timestamp": "2026-12-05T00:10:00.955157+00:00",
       "score": 85,
       "color": "green",
       "side": "long",
@@ -928,7 +928,7 @@
     },
     {
       "ticker": "O",
-      "timestamp": "2026-12-04T21:54:16.273151+00:00",
+      "timestamp": "2026-12-05T00:06:32.089177+00:00",
       "score": 83,
       "color": "green",
       "side": "long",
@@ -1400,7 +1400,7 @@
     },
     {
       "ticker": "KIM",
-      "timestamp": "2026-12-04T21:55:36.281863+00:00",
+      "timestamp": "2026-12-05T00:07:51.534130+00:00",
       "score": 82,
       "color": "green",
       "side": "long",
@@ -1891,7 +1891,7 @@
     },
     {
       "ticker": "CHD",
-      "timestamp": "2026-12-04T21:58:30.751364+00:00",
+      "timestamp": "2026-12-05T00:10:43.241143+00:00",
       "score": 82,
       "color": "green",
       "side": "long",
@@ -2323,7 +2323,7 @@
     },
     {
       "ticker": "COR",
-      "timestamp": "2026-12-04T22:00:01.042766+00:00",
+      "timestamp": "2026-12-05T00:12:10.446147+00:00",
       "score": 82,
       "color": "green",
       "side": "long",
@@ -2765,7 +2765,7 @@
     },
     {
       "ticker": "ALL",
-      "timestamp": "2026-12-04T21:57:10.781398+00:00",
+      "timestamp": "2026-12-05T00:09:24.489334+00:00",
       "score": 81,
       "color": "green",
       "side": "long",
@@ -3237,7 +3237,7 @@
     },
     {
       "ticker": "PHG",
-      "timestamp": "2026-12-04T22:01:59.949051+00:00",
+      "timestamp": "2026-12-05T00:14:07.245755+00:00",
       "score": 80,
       "color": "green",
       "side": "long",
@@ -3699,7 +3699,7 @@
     },
     {
       "ticker": "REYN",
-      "timestamp": "2026-12-04T22:00:18.948698+00:00",
+      "timestamp": "2026-12-05T00:12:28.136119+00:00",
       "score": 79,
       "color": "green",
       "side": "long",
@@ -4149,7 +4149,7 @@
     },
     {
       "ticker": "NATL",
-      "timestamp": "2026-12-04T22:00:51.352534+00:00",
+      "timestamp": "2026-12-05T00:12:59.913601+00:00",
       "score": 79,
       "color": "green",
       "side": "long",
@@ -4558,7 +4558,7 @@
     },
     {
       "ticker": "REG",
-      "timestamp": "2026-12-04T22:01:56.243183+00:00",
+      "timestamp": "2026-12-05T00:14:05.073156+00:00",
       "score": 79,
       "color": "green",
       "side": "long",
@@ -5029,7 +5029,7 @@
     },
     {
       "ticker": "IDA",
-      "timestamp": "2026-12-04T22:02:55.476542+00:00",
+      "timestamp": "2026-12-05T00:14:59.101532+00:00",
       "score": 79,
       "color": "green",
       "side": "long",
@@ -5513,7 +5513,7 @@
     },
     {
       "ticker": "AMTM",
-      "timestamp": "2026-12-04T21:58:55.975421+00:00",
+      "timestamp": "2026-12-05T00:11:07.462749+00:00",
       "score": 78,
       "color": "green",
       "side": "long",
@@ -5956,7 +5956,7 @@
     },
     {
       "ticker": "PGNY",
-      "timestamp": "2026-12-04T22:01:02.717339+00:00",
+      "timestamp": "2026-12-05T00:13:12.920684+00:00",
       "score": 78,
       "color": "green",
       "side": "long",
@@ -6393,7 +6393,7 @@
     },
     {
       "ticker": "PAYC",
-      "timestamp": "2026-12-04T22:03:29.959678+00:00",
+      "timestamp": "2026-12-05T00:15:47.114526+00:00",
       "score": 76,
       "color": "green",
       "side": "long",
@@ -6886,7 +6886,7 @@
   "short": [
     {
       "ticker": "NMZ",
-      "timestamp": "2026-12-04T21:58:45.558737+00:00",
+      "timestamp": "2026-12-05T00:10:58.576846+00:00",
       "score": 85,
       "color": "green",
       "side": "short",
@@ -7313,7 +7313,7 @@
     },
     {
       "ticker": "NPKI",
-      "timestamp": "2026-12-04T22:03:17.924510+00:00",
+      "timestamp": "2026-12-05T00:15:19.315276+00:00",
       "score": 85,
       "color": "green",
       "side": "short",
@@ -7783,7 +7783,7 @@
     },
     {
       "ticker": "ET",
-      "timestamp": "2026-12-04T21:54:06.147680+00:00",
+      "timestamp": "2026-12-05T00:06:24.767669+00:00",
       "score": 84,
       "color": "green",
       "side": "short",
@@ -8251,7 +8251,7 @@
     },
     {
       "ticker": "AUPH",
-      "timestamp": "2026-12-04T22:03:10.074798+00:00",
+      "timestamp": "2026-12-05T00:15:14.109548+00:00",
       "score": 80,
       "color": "green",
       "side": "short",
@@ -8722,7 +8722,7 @@
     },
     {
       "ticker": "CMCSA",
-      "timestamp": "2026-12-04T21:53:31.194806+00:00",
+      "timestamp": "2026-12-05T00:05:47.216736+00:00",
       "score": 77,
       "color": "green",
       "side": "short",
@@ -9179,7 +9179,7 @@
     },
     {
       "ticker": "NEA",
-      "timestamp": "2026-12-04T21:56:16.713155+00:00",
+      "timestamp": "2026-12-05T00:08:33.183118+00:00",
       "score": 77,
       "color": "green",
       "side": "short",
@@ -9627,7 +9627,7 @@
     },
     {
       "ticker": "EC",
-      "timestamp": "2026-12-04T21:59:28.911974+00:00",
+      "timestamp": "2026-12-05T00:11:39.902625+00:00",
       "score": 77,
       "color": "green",
       "side": "short",
@@ -10071,7 +10071,7 @@
     },
     {
       "ticker": "JFR",
-      "timestamp": "2026-12-04T22:01:34.726082+00:00",
+      "timestamp": "2026-12-05T00:13:42.891790+00:00",
       "score": 76,
       "color": "green",
       "side": "short",
@@ -10474,7 +10474,7 @@
     },
     {
       "ticker": "BA",
-      "timestamp": "2026-12-04T21:53:55.345604+00:00",
+      "timestamp": "2026-12-05T00:06:12.199977+00:00",
       "score": 75,
       "color": "green",
       "side": "short",
@@ -10918,7 +10918,7 @@
     },
     {
       "ticker": "NOW",
-      "timestamp": "2026-12-04T21:54:12.762466+00:00",
+      "timestamp": "2026-12-05T00:06:28.983329+00:00",
       "score": 75,
       "color": "green",
       "side": "short",
@@ -11351,7 +11351,7 @@
     },
     {
       "ticker": "OCUL",
-      "timestamp": "2026-12-04T21:54:45.526688+00:00",
+      "timestamp": "2026-12-05T00:07:01.202971+00:00",
       "score": 75,
       "color": "green",
       "side": "short",
@@ -11787,7 +11787,7 @@
     },
     {
       "ticker": "MUC",
-      "timestamp": "2026-12-04T22:02:27.262962+00:00",
+      "timestamp": "2026-12-05T00:14:33.095930+00:00",
       "score": 75,
       "color": "green",
       "side": "short",
@@ -12197,7 +12197,7 @@
     },
     {
       "ticker": "NVAX",
-      "timestamp": "2026-12-04T21:56:05.251211+00:00",
+      "timestamp": "2026-12-05T00:08:19.253735+00:00",
       "score": 73,
       "color": "yellow",
       "side": "short",
@@ -12655,8 +12655,8 @@
       ]
     },
     {
-      "ticker": "OCFC",
-      "timestamp": "2026-12-04T22:01:31.222234+00:00",
+      "ticker": "JPM",
+      "timestamp": "2026-12-05T00:06:44.832586+00:00",
       "score": 72,
       "color": "yellow",
       "side": "short",
@@ -12667,22 +12667,22 @@
       "timeframes": {
         "daily": {
           "timeframe": "daily",
-          "score": 50,
-          "color": "red",
+          "score": 60,
+          "color": "yellow",
           "structure_bias": "bearish",
           "regime": "neutral",
           "rsi_penalty": 0,
           "modules": {
             "sr": {
-              "score": 53,
-              "color": "red"
+              "score": 66,
+              "color": "yellow"
             },
             "pattern": {
-              "score": 0,
+              "score": 35,
               "color": "red"
             },
             "candle": {
-              "score": 100,
+              "score": 90,
               "color": "green"
             },
             "trend": {
@@ -12690,7 +12690,7 @@
               "color": "green"
             },
             "momentum": {
-              "score": 50,
+              "score": 45,
               "color": "red"
             },
             "volume": {
@@ -12701,43 +12701,52 @@
           "key_levels": {
             "supports": [
               {
-                "price": 16.6,
-                "score": 50,
-                "color": "yellow"
-              },
-              {
-                "price": 16.16,
-                "score": 41,
+                "price": 316.595,
+                "score": 48,
                 "color": "red"
               },
               {
-                "price": 15.6,
-                "score": 46,
+                "price": 316.23,
+                "score": 43,
+                "color": "red"
+              },
+              {
+                "price": 309.87,
+                "score": 33,
                 "color": "red"
               }
             ],
             "resistances": [
               {
-                "price": 17.13,
-                "score": 53,
+                "price": 320.16,
+                "score": 61,
                 "color": "yellow"
               },
               {
-                "price": 17.32875,
-                "score": 44,
+                "price": 320.83,
+                "score": 43,
                 "color": "red"
               },
               {
-                "price": 17.855,
-                "score": 38,
-                "color": "red"
+                "price": 325.40500000000003,
+                "score": 66,
+                "color": "yellow"
               }
             ]
           },
-          "patterns": [],
+          "patterns": [
+            {
+              "name": "rebote_en_resistencia",
+              "direction": "bearish",
+              "color": "yellow",
+              "level": 320.83,
+              "level_score": 43,
+              "weight": 35
+            }
+          ],
           "candles": [
             {
-              "name": "three_black_crows",
+              "name": "bearish_engulfing",
               "direction": "bearish",
               "color": "red",
               "in_zone": true,
@@ -12745,46 +12754,46 @@
             }
           ],
           "indicators": {
-            "close": 16.715,
-            "ema_8": 17.23413454728982,
-            "ema_20": 17.454031361735655,
-            "ema_200": 18.232993375280103,
-            "vwap": 16.766666666666666,
-            "rsi": 37.05321676096639,
-            "adx": 20.383630915879728,
-            "plus_di": 17.597949709370656,
-            "minus_di": 29.238951797650184,
-            "stoch_k": 10.660540245477652,
-            "stoch_d": 18.91745308348188,
-            "atr": 0.39122033891548735,
-            "atr_pct": 2.340534483490801,
-            "atr_pctl": 56.00000000000001,
-            "rel_vol": 0.7641707599627964,
-            "bb_upper": 18.548819230235164,
-            "bb_mid": 17.66225,
-            "bb_lower": 16.775680769764836,
-            "bb_width": 10.039142580760254,
-            "bb_pct_b": -0.03422223989701329,
-            "macd": -0.11486342898303192,
-            "macd_signal": 0.019252145868658317,
-            "macd_hist": -0.13411557485169023,
-            "kc_upper": 18.040861870108888,
-            "kc_mid": 17.454031361735655,
-            "kc_lower": 16.867200853362423,
-            "obv": -704216.0
+            "close": 317.7,
+            "ema_8": 321.55616837077787,
+            "ema_20": 325.9729232095568,
+            "ema_200": 330.0925905330059,
+            "vwap": 318.72166666666664,
+            "rsi": 39.60165866036144,
+            "adx": 21.95528412571135,
+            "plus_di": 19.404563932470136,
+            "minus_di": 31.672631952990482,
+            "stoch_k": 31.997364924027334,
+            "stoch_d": 36.09807836026291,
+            "atr": 7.0765404092930035,
+            "atr_pct": 2.2274285203943984,
+            "atr_pctl": 71.0,
+            "rel_vol": 0.6694674949967473,
+            "bb_upper": 349.9511991765181,
+            "bb_mid": 327.8975,
+            "bb_lower": 305.84380082348184,
+            "bb_width": 13.451581165771707,
+            "bb_pct_b": 0.268802958669676,
+            "macd": -4.723480225679623,
+            "macd_signal": -4.438281465552817,
+            "macd_hist": -0.28519876012680623,
+            "kc_upper": 336.5877338234963,
+            "kc_mid": 325.9729232095568,
+            "kc_lower": 315.35811259561734,
+            "obv": 5067256.0
           }
         },
         "h1": {
           "timeframe": "h1",
-          "score": 70,
-          "color": "yellow",
+          "score": 50,
+          "color": "red",
           "structure_bias": "bearish",
-          "regime": "trending",
+          "regime": "ranging",
           "rsi_penalty": 0,
           "modules": {
             "sr": {
-              "score": 64,
-              "color": "yellow"
+              "score": 81,
+              "color": "green"
             },
             "pattern": {
               "score": 28,
@@ -12795,50 +12804,45 @@
               "color": "green"
             },
             "trend": {
-              "score": 100,
-              "color": "green"
+              "score": 70,
+              "color": "yellow"
             },
             "momentum": {
-              "score": 73,
+              "score": 60,
               "color": "yellow"
             },
             "volume": {
-              "score": 65,
-              "color": "yellow"
+              "score": 75,
+              "color": "green"
             }
           },
           "key_levels": {
             "supports": [
               {
-                "price": 16.65,
-                "score": 42,
-                "color": "red"
+                "price": 317.1383333333333,
+                "score": 81,
+                "color": "green"
               },
               {
-                "price": 16.64,
-                "score": 62,
+                "price": 309.44,
+                "score": 67,
                 "color": "yellow"
-              },
-              {
-                "price": 16.465,
-                "score": 21,
-                "color": "red"
               }
             ],
             "resistances": [
               {
-                "price": 16.93166666666667,
-                "score": 64,
-                "color": "yellow"
-              },
-              {
-                "price": 17.148333333333333,
+                "price": 321.565,
                 "score": 54,
                 "color": "yellow"
               },
               {
-                "price": 17.31,
-                "score": 37,
+                "price": 322.43,
+                "score": 51,
+                "color": "yellow"
+              },
+              {
+                "price": 325.9483333333333,
+                "score": 48,
                 "color": "red"
               }
             ]
@@ -12848,7 +12852,7 @@
               "name": "pullback_a_ema8",
               "direction": "bearish",
               "color": "red",
-              "level": 16.78260598185999,
+              "level": 319.0527180985423,
               "weight": 28
             }
           ],
@@ -12862,41 +12866,41 @@
             }
           ],
           "indicators": {
-            "close": 16.715,
-            "ema_8": 16.78260598185999,
-            "ema_20": 16.949347871820773,
-            "ema_200": 17.438648426103192,
-            "vwap": 16.762021725490197,
-            "rsi": 29.57515263568841,
-            "adx": 47.89625588113313,
-            "plus_di": 11.54510413190867,
-            "minus_di": 36.40403207380697,
-            "stoch_k": 26.18015729883638,
-            "stoch_d": 21.412181715948304,
-            "atr": 0.10750567225022596,
-            "atr_pct": 0.6431688438541787,
-            "atr_pctl": 13.0,
-            "rel_vol": 1.9959200832523551,
-            "bb_upper": 17.511727905118576,
-            "bb_mid": 16.95225,
-            "bb_lower": 16.392772094881423,
-            "bb_width": 6.600633014715767,
-            "bb_pct_b": 0.2879719665160715,
-            "macd": -0.18943789809649303,
-            "macd_signal": -0.1902576257662521,
-            "macd_hist": 0.0008197276697590739,
-            "kc_upper": 17.110606380196113,
-            "kc_mid": 16.949347871820773,
-            "kc_lower": 16.788089363445433,
-            "obv": -208939.0
+            "close": 317.7,
+            "ema_8": 319.0527180985423,
+            "ema_20": 320.58130046154946,
+            "ema_200": 328.3520945219998,
+            "vwap": 318.5534600815452,
+            "rsi": 38.11468190393826,
+            "adx": 12.720747162276497,
+            "plus_di": 21.566277682791224,
+            "minus_di": 32.7714175403232,
+            "stoch_k": 21.944283198244364,
+            "stoch_d": 18.94094969057664,
+            "atr": 1.880496237961051,
+            "atr_pct": 0.591909423343107,
+            "atr_pctl": 5.0,
+            "rel_vol": 2.5075012297097885,
+            "bb_upper": 327.40419007478334,
+            "bb_mid": 321.23875000000004,
+            "bb_lower": 315.07330992521673,
+            "bb_width": 3.8385406958427675,
+            "bb_pct_b": 0.21301724150449833,
+            "macd": -1.2827840692390282,
+            "macd_signal": -0.8738821951065046,
+            "macd_hist": -0.40890187413252366,
+            "kc_upper": 323.40204481849105,
+            "kc_mid": 320.58130046154946,
+            "kc_lower": 317.7605561046079,
+            "obv": -1278177.0
           }
         },
         "m5": {
           "timeframe": "m5",
-          "score": 54,
-          "color": "red",
+          "score": 63,
+          "color": "yellow",
           "structure_bias": "bearish",
-          "regime": "volatile",
+          "regime": "neutral",
           "rsi_penalty": 0,
           "modules": {
             "sr": {
@@ -12912,12 +12916,12 @@
               "color": "red"
             },
             "trend": {
-              "score": 58,
-              "color": "red"
+              "score": 73,
+              "color": "yellow"
             },
             "momentum": {
-              "score": 58,
-              "color": "red"
+              "score": 73,
+              "color": "yellow"
             },
             "volume": {
               "score": 75,
@@ -12927,25 +12931,35 @@
           "key_levels": {
             "supports": [
               {
-                "price": 16.675714285714285,
-                "score": 100,
-                "color": "green"
-              }
-            ],
-            "resistances": [
-              {
-                "price": 16.807857142857145,
-                "score": 90,
-                "color": "green"
-              },
-              {
-                "price": 16.811,
+                "price": 317.3413888888889,
                 "score": 94,
                 "color": "green"
               },
               {
-                "price": 16.9025,
-                "score": 65,
+                "price": 313.5883333333333,
+                "score": 67,
+                "color": "yellow"
+              },
+              {
+                "price": 312.4,
+                "score": 48,
+                "color": "red"
+              }
+            ],
+            "resistances": [
+              {
+                "price": 318.3813888888889,
+                "score": 100,
+                "color": "green"
+              },
+              {
+                "price": 320.6014285714286,
+                "score": 75,
+                "color": "green"
+              },
+              {
+                "price": 321.6154166666667,
+                "score": 74,
                 "color": "yellow"
               }
             ]
@@ -12955,40 +12969,40 @@
               "name": "rebote_en_resistencia",
               "direction": "bearish",
               "color": "red",
-              "level": 16.807857142857145,
-              "level_score": 90,
+              "level": 318.3813888888889,
+              "level_score": 100,
               "weight": 45
             }
           ],
           "candles": [],
           "indicators": {
-            "close": 16.715,
-            "ema_8": 16.740026490154897,
-            "ema_20": 16.733024267908025,
-            "ema_200": 16.932128597945542,
-            "vwap": 16.758078980392156,
-            "rsi": 46.36221134855657,
-            "adx": 14.882362832837646,
-            "plus_di": 30.49170475389944,
-            "minus_di": 28.002700811540265,
-            "stoch_k": 75.42087542087587,
-            "stoch_d": 82.54769921436656,
-            "atr": 0.025601797411299636,
-            "atr_pct": 0.15316660132395835,
-            "atr_pctl": 90.0,
-            "rel_vol": 2.8129810159055926,
-            "bb_upper": 16.78727340280293,
-            "bb_mid": 16.729,
-            "bb_lower": 16.670726597197067,
-            "bb_width": 0.6966752681323707,
-            "bb_pct_b": 0.37987658754591463,
-            "macd": 0.0018503908592819585,
-            "macd_signal": -0.0036471952158482934,
-            "macd_hist": 0.0054975860751302515,
-            "kc_upper": 16.771426964024975,
-            "kc_mid": 16.733024267908025,
-            "kc_lower": 16.694621571791075,
-            "obv": -135000.0
+            "close": 317.7,
+            "ema_8": 317.69284082513946,
+            "ema_20": 317.9224608783426,
+            "ema_200": 320.6123549655972,
+            "vwap": 318.5510099198214,
+            "rsi": 45.13873689363314,
+            "adx": 22.421158954151515,
+            "plus_di": 26.60276870924239,
+            "minus_di": 27.241240259119298,
+            "stoch_k": 47.027027027026264,
+            "stoch_d": 44.2242242242235,
+            "atr": 0.42457564199307346,
+            "atr_pct": 0.1336404287041465,
+            "atr_pctl": 56.99999999999999,
+            "rel_vol": 7.568036365811352,
+            "bb_upper": 319.78822441677323,
+            "bb_mid": 318.10025,
+            "bb_lower": 316.4122755832268,
+            "bb_width": 1.061284558420319,
+            "bb_pct_b": 0.38144073866795963,
+            "macd": -0.2828183753886151,
+            "macd_signal": -0.30315346276879707,
+            "macd_hist": 0.02033508738018197,
+            "kc_upper": 318.55932434133217,
+            "kc_mid": 317.9224608783426,
+            "kc_lower": 317.285597415353,
+            "obv": -437659.0
           }
         }
       },
@@ -13011,74 +13025,80 @@
         },
         {
           "icon": "\u2705",
-          "label": "Vela: three black crows",
+          "label": "Niveles S/R correctos",
+          "detail": "Zona operativa razonable",
+          "points": 6
+        },
+        {
+          "icon": "\u2705",
+          "label": "Vela: bearish engulfing",
           "detail": "bearish en VWAP",
           "points": 5
         }
       ],
       "sparkline": [
-        18.14,
-        18.26,
-        18.08,
-        18.25,
-        18.1,
-        18.0,
-        18.06,
-        17.77,
-        17.54,
-        17.43,
-        17.21,
-        17.42,
-        17.61,
-        17.66,
-        17.84,
-        17.53,
-        17.57,
-        17.25,
-        16.82,
-        16.71
+        334.46,
+        341.9,
+        342.03,
+        343.34,
+        342.75,
+        346.26,
+        338.26,
+        329.87,
+        324.13,
+        320.37,
+        310.75,
+        316.49,
+        317.14,
+        316.66,
+        323.36,
+        322.43,
+        324.12,
+        325.1,
+        320.82,
+        317.7
       ],
       "chart_5d": [
         {
           "date": "2026-11-30",
-          "o": 17.8,
-          "h": 17.8,
-          "l": 17.51,
-          "c": 17.53
+          "o": 324.34,
+          "h": 326.88,
+          "l": 322.43,
+          "c": 322.43
         },
         {
           "date": "2026-12-01",
-          "o": 17.48,
-          "h": 17.59,
-          "l": 17.31,
-          "c": 17.57
+          "o": 324.94,
+          "h": 326.07,
+          "l": 323.1,
+          "c": 324.12
         },
         {
           "date": "2026-12-02",
-          "o": 17.52,
-          "h": 17.61,
-          "l": 17.25,
-          "c": 17.25
+          "o": 326.08,
+          "h": 329.89,
+          "l": 324.87,
+          "c": 325.1
         },
         {
           "date": "2026-12-03",
-          "o": 16.9,
-          "h": 16.9,
-          "l": 16.6,
-          "c": 16.82
+          "o": 317.76,
+          "h": 322.37,
+          "l": 317.26,
+          "c": 320.82
         },
         {
           "date": "2026-12-04",
-          "o": 16.86,
-          "h": 16.91,
-          "l": 16.68,
-          "c": 16.71
+          "o": 321.06,
+          "h": 321.87,
+          "l": 316.6,
+          "c": 317.7
         }
       ]
     },
     {
       "ticker": "BKSY",
-      "timestamp": "2026-12-04T22:02:18.681650+00:00",
+      "timestamp": "2026-12-05T00:14:25.624941+00:00",
       "score": 72,
       "color": "yellow",
       "side": "short",
@@ -13803,30 +13823,16 @@
     "long": {
       "Bienes Ra\u00edces": [
         {
-          "ticker": "BRX",
+          "ticker": "WELL",
           "score": 85
         },
         {
-          "ticker": "WELL",
+          "ticker": "BRX",
           "score": 85
         },
         {
           "ticker": "O",
           "score": 83
-        }
-      ],
-      "Consumo B\u00e1sico": [
-        {
-          "ticker": "CHD",
-          "score": 82
-        },
-        {
-          "ticker": "CHEF",
-          "score": 74
-        },
-        {
-          "ticker": "USFD",
-          "score": 70
         }
       ],
       "Salud": [
@@ -13843,6 +13849,20 @@
           "score": 78
         }
       ],
+      "Consumo B\u00e1sico": [
+        {
+          "ticker": "CHD",
+          "score": 82
+        },
+        {
+          "ticker": "CHEF",
+          "score": 74
+        },
+        {
+          "ticker": "KHC",
+          "score": 70
+        }
+      ],
       "Financiero": [
         {
           "ticker": "ALL",
@@ -13855,6 +13875,20 @@
         {
           "ticker": "CBOE",
           "score": 67
+        }
+      ],
+      "Tecnolog\u00eda": [
+        {
+          "ticker": "NATL",
+          "score": 79
+        },
+        {
+          "ticker": "PAYC",
+          "score": 76
+        },
+        {
+          "ticker": "ROP",
+          "score": 70
         }
       ],
       "Utilities": [
@@ -13885,20 +13919,6 @@
           "score": 72
         }
       ],
-      "Tecnolog\u00eda": [
-        {
-          "ticker": "NATL",
-          "score": 79
-        },
-        {
-          "ticker": "PAYC",
-          "score": 76
-        },
-        {
-          "ticker": "ROP",
-          "score": 70
-        }
-      ],
       "Industrial": [
         {
           "ticker": "AMTM",
@@ -13909,7 +13929,7 @@
           "score": 71
         },
         {
-          "ticker": "MRCY",
+          "ticker": "FCN",
           "score": 70
         }
       ],
@@ -13933,26 +13953,12 @@
           "score": 71
         },
         {
-          "ticker": "MSGE",
-          "score": 67
-        },
-        {
           "ticker": "RCI",
           "score": 67
-        }
-      ],
-      "Otros": [
-        {
-          "ticker": "AKR",
-          "score": 70
         },
         {
-          "ticker": "TXRH",
-          "score": 63
-        },
-        {
-          "ticker": "CGAU",
-          "score": 60
+          "ticker": "MSGE",
+          "score": 67
         }
       ],
       "Energ\u00eda": [
@@ -13967,6 +13973,20 @@
         {
           "ticker": "TS",
           "score": 69
+        }
+      ],
+      "Otros": [
+        {
+          "ticker": "AKR",
+          "score": 70
+        },
+        {
+          "ticker": "TXRH",
+          "score": 63
+        },
+        {
+          "ticker": "CGAU",
+          "score": 60
         }
       ]
     },
@@ -14009,7 +14029,7 @@
           "score": 77
         },
         {
-          "ticker": "CRC",
+          "ticker": "OXY",
           "score": 70
         }
       ],
@@ -14037,7 +14057,7 @@
           "score": 70
         },
         {
-          "ticker": "CCOI",
+          "ticker": "MOMO",
           "score": 67
         }
       ],
@@ -14083,14 +14103,18 @@
           "score": 70
         }
       ],
-      "Otros": [
+      "Consumo B\u00e1sico": [
         {
-          "ticker": "PNFP",
+          "ticker": "EDU",
           "score": 70
         },
         {
-          "ticker": "BXP",
-          "score": 61
+          "ticker": "BG",
+          "score": 70
+        },
+        {
+          "ticker": "ODD",
+          "score": 68
         }
       ],
       "Bienes Ra\u00edces": [
@@ -14107,18 +14131,10 @@
           "score": 63
         }
       ],
-      "Consumo B\u00e1sico": [
+      "Otros": [
         {
-          "ticker": "EDU",
+          "ticker": "PNFP",
           "score": 70
-        },
-        {
-          "ticker": "BG",
-          "score": 70
-        },
-        {
-          "ticker": "ODD",
-          "score": 68
         }
       ],
       "Utilities": [
